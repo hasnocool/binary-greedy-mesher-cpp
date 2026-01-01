@@ -1,6 +1,8 @@
+.env
 /*.vs*
 *build*
 settings.json
+.env
 libraries/*
 !libraries/include
 !libraries/glad
